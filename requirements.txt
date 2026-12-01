@@ -1,0 +1,9 @@
+ultralytics
+supervision
+opencv-python
+numpy
+torch
+transformers
+pillow
+openvino      # kiosk
+pyserial      # scales

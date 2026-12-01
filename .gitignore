@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+.env.*
+.ipynb_checkpoints/
+# data, weights, outputs
+data/raw/
+datasets/
+runs/
+*.pt
+*.pth
+*.onnx
+*.engine
+*.mp4
+*.mov
+*.zip
+*.tar
+*.npz
+*.pkl
+# OS / editors
+.DS_Store
+.vscode/
+.idea/
